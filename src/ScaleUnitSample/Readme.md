@@ -83,7 +83,7 @@ The below prerequisites are required at runtime for both modes: Self-Hosted and 
 #Components' outputs
 Once the build is successfully completed, you can leverage the outputs to deploy your extensions:
 - Cloud Scale Unit extension package is located in ScaleUnit\bin\Debug\netstandard2.0 folder - used for Cloud deployments
-- Scale Unit extension installer is located in Installer\bin\Debug\net472  - used for on-prem (in-store) installations 
+- For on-prem (in-store) installations, use `Installer\bin\Debug\net48\ScaleUnit.Sample.Installer.exe`.
 
 #Test and Debug
 
